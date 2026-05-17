@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WATTNG — Nigeria's Private Power Utility</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-brand">WATTNG</div>
+  <ul class="nav-links">
+    <li><a href="#problem">Problem</a></li>
+    <li><a href="#solution">Solution</a></li>
+    <li><a href="#model">Model</a></li>
+    <li><a href="#revenue">Revenue</a></li>
+    <li><a href="#roadmap">Roadmap</a></li>
+    <li><a href="#ask">Invest</a></li>
+    <li><a href="#waitlist" style="color:var(--volt);">Join Waitlist</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero" style="padding-top:58px;">
+  <div class="grid-bg">
+    <svg viewBox="0 0 1400 900" preserveAspectRatio="xMidYMid slice">
+      <line x1="0" y1="150" x2="1400" y2="150" stroke="#00d4ff" stroke-width="0.5"/>
+      <line x1="0" y1="300" x2="1400" y2="300" stroke="#00d4ff" stroke-width="0.5"/>
+      <line x1="0" y1="450" x2="1400" y2="450" stroke="#00d4ff" stroke-width="0.5"/>
+      <line x1="0" y1="600" x2="1400" y2="600" stroke="#00d4ff" stroke-width="0.5"/>
+      <line x1="0" y1="750" x2="1400" y2="750" stroke="#00d4ff" stroke-width="0.5"/>
+      <line x1="200" y1="0" x2="200" y2="900" stroke="#00d4ff" stroke-width="0.5"/>
+      <line x1="400" y1="0" x2="400" y2="900" stroke="#00d4ff" stroke-width="0.5"/>
+      <line x1="600" y1="0" x2="600" y2="900" stroke="#00d4ff" stroke-width="0.5"/>
+      <line x1="800" y1="0" x2="800" y2="900" stroke="#00d4ff" stroke-width="0.5"/>
+      <line x1="1000" y1="0" x2="1000" y2="900" stroke="#00d4ff" stroke-width="0.5"/>
+      <line x1="1200" y1="0" x2="1200" y2="900" stroke="#00d4ff" stroke-width="0.5"/>
+      <circle cx="200" cy="150" r="3" fill="#c8ff00"/>
+      <circle cx="600" cy="300" r="3" fill="#c8ff00"/>
+      <circle cx="1000" cy="150" r="3" fill="#c8ff00"/>
+      <circle cx="400" cy="450" r="4" fill="#00d4ff"/>
+      <circle cx="800" cy="600" r="4" fill="#00d4ff"/>
+      <circle cx="1200" cy="450" r="3" fill="#c8ff00"/>
+      <line x1="200" y1="150" x2="600" y2="300" stroke="#c8ff00" stroke-width="0.8"/>
+      <line x1="600" y1="300" x2="1000" y2="150" stroke="#c8ff00" stroke-width="0.8"/>
+      <line x1="400" y1="450" x2="800" y2="600" stroke="#00d4ff" stroke-width="0.8"/>
+      <line x1="800" y1="600" x2="1200" y2="450" stroke="#00d4ff" stroke-width="0.8"/>
+    </svg>
+  </div>
+
+  <p class="hero-eyebrow">Pre-Series A Seed · January 2026 · Federal Republic of Nigeria</p>
+  <h1 class="hero-title">
+    <span class="volt">WATT</span><span class="ng">NG</span>
+  </h1>
+  <p class="hero-sub">Nigeria's Private Power Utility. We build centralized solar power plants on Nigerian land, run our own 33kV distribution lines, and deliver 24/7 clean electricity directly to businesses, markets, estates and institutions — exactly as a utility company operates, but privately owned, faster, and completely reliable.</p>
+
+  <div class="hero-metrics">
+    <div class="metric">
+      <h3 class="c-ember">85M</h3>
+      <p>Nigerians with<br>zero electricity access</p>
+    </div>
+    <div class="metric">
+      <h3 class="c-sun">N27T</h3>
+      <p>Annual diesel spend<br>by Nigerian businesses</p>
+    </div>
+    <div class="metric">
+      <h3 class="c-volt">$5M</h3>
+      <p>Seed raise<br>target</p>
+    </div>
+    <div class="metric">
+      <h3 class="c-electric">$500M+</h3>
+      <p>Revenue target<br>Year 6</p>
+    </div>
+  </div>
+
+  <div class="scroll-hint">Scroll to explore the opportunity</div>
+</section>
+
+<!-- PROBLEM -->
+<section id="problem">
+  <div class="eyebrow">Section 01 — The Crisis</div>
+  <h2 class="section-title">NIGERIA IS<br><span class="hl-ember">IN THE DARK</span></h2>
+
+  <div class="problem-grid">
+    <div>
+      <p class="lead">Nigeria's 220 million people share less than 4,000 megawatts of grid electricity — 18MW per million people. The consequence: Nigerian businesses spend an estimated N27 trillion annually on diesel generators — their primary power source.</p>
+
+      <div class="problem-right">
+        <p>The national grid has never delivered more than 5,000MW for a country of 220 million people. The United States delivers 1,300,000MW for 340 million. Nigeria is not merely underdeveloped — it is categorically different in the wrong direction.</p>
+        <p>Every Nigerian business has become its own power utility. A mid-sized Lagos business burning 200 litres of diesel per day at N1,200/litre spends N240,000 daily — N87.6 million per year — just to keep the lights on. The World Bank estimated Nigeria's annual GDP loss from power outages at $29 billion in 2024.</p>
+      </div>
+
+      <div class="blackout-visual reveal">
+        <h4>Electricity Access — MW per Million People (2026)</h4>
+        <div class="power-bar-row">
+          <div class="power-bar-label">USA</div>
+          <div class="power-bar-track">
+            <div class="power-bar-fill" style="width:100%;background:linear-gradient(90deg,#00d4ff,#c8ff00);"></div>
+          </div>
+          <div class="power-bar-val">3,824 MW</div>
+        </div>
+        <div class="power-bar-row">
+          <div class="power-bar-label">S. Africa</div>
+          <div class="power-bar-track">
+            <div class="power-bar-fill" style="width:17%;background:linear-gradient(90deg,#00d4ff,#c8ff00);"></div>
+          </div>
+          <div class="power-bar-val">667 MW</div>
+        </div>
+        <div class="power-bar-row">
+          <div class="power-bar-label">Ghana</div>
+          <div class="power-bar-track">
+            <div class="power-bar-fill" style="width:4%;background:#ffaa00;"></div>
+          </div>
+          <div class="power-bar-val">156 MW</div>
+        </div>
+        <div class="power-bar-row">
+          <div class="power-bar-label">Kenya</div>
+          <div class="power-bar-track">
+            <div class="power-bar-fill" style="width:2%;background:#ffaa00;"></div>
+          </div>
+          <div class="power-bar-val">69 MW</div>
+        </div>
+        <div class="power-bar-row">
+          <div class="power-bar-label">Nigeria</div>
+          <div class="power-bar-track">
+            <div class="power-bar-fill" style="width:0.5%;background:#ff5500;"></div>
+          </div>
+          <div class="power-bar-val">18 MW</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pain-cards reveal">
+      <div class="pain-card">
+        <div class="num">N27T</div>
+        <h4>Annual diesel generator spend by Nigerian businesses — the exact revenue WATTNG captures.</h4>
+      </div>
+      <div class="pain-card">
+        <div class="num">85M</div>
+        <h4>Nigerians with zero grid access whatsoever — bigger than the entire population of Germany.</h4>
+      </div>
+      <div class="pain-card">
+        <div class="num">18MW</div>
+        <h4>Grid capacity per million Nigerians. The US delivers 3,824MW per million. Nigeria is 212x behind.</h4>
+      </div>
+      <div class="pain-card">
+        <div class="num pos">90%</div>
+        <h4>Drop in solar costs over 10 years. Generating power via solar + battery now costs N80-120/kWh vs N380-480/kWh for diesel.</h4>
+      </div>
+      <div class="pain-card">
+        <div class="num">$29B</div>
+        <h4>World Bank estimated Nigeria GDP loss annually due to unreliable electricity (2024).</h4>
+      </div>
+      <div class="pain-card">
+        <div class="num pos">2023</div>
+        <h4>NERC Mini-Grid Regulations revised — explicitly permitting private companies to generate, distribute, and sell electricity outside the national grid.</h4>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section id="solution">
+  <div class="eyebrow">Section 02 — The Solution</div>
+  <h2 class="section-title">PRIVATE<br><span class="hl-volt">SOLAR UTILITY.</span><br><span class="hl-elec">ZERO UPFRONT.</span></h2>
+
+  <div class="solution-hero-line reveal">
+    We build, own, and operate Nigeria's solar utility network. Customers pay less than their diesel bill from Day 1. We own the infrastructure. They own the power.
+  </div>
+
+  <div class="utility-explainer reveal">
+    <div class="utility-box">
+      <span class="utility-label">WATTNG IS NOT ROOFTOP SOLAR</span>
+      <p>Think of WATTNG as building a private NEPA — but one that actually works. We build <strong>centralized solar power plants on our own land</strong>, connect them via our own 33kV private distribution network, and supply electricity to entire clusters of customers. Customers receive a smart meter and uninterrupted power. We own everything upstream.</p>
+    </div>
+  </div>
+
+  <div class="flow-diagram reveal">
+    <h4>End-to-End System Flow</h4>
+    <div class="flow-steps">
+      <div class="flow-step"><div class="flow-icon">&#9728;</div><div class="flow-name">SOLAR FARM</div></div>
+      <div class="flow-arrow">&#8594;</div>
+      <div class="flow-step"><div class="flow-icon">&#128267;</div><div class="flow-name">BATTERY BESS</div></div>
+      <div class="flow-arrow">&#8594;</div>
+      <div class="flow-step"><div class="flow-icon">&#9889;</div><div class="flow-name">STEP-UP TRANS.</div></div>
+      <div class="flow-arrow">&#8594;</div>
+      <div class="flow-step"><div class="flow-icon">&#128268;</div><div class="flow-name">33kV LINES</div></div>
+      <div class="flow-arrow">&#8594;</div>
+      <div class="flow-step"><div class="flow-icon">&#9650;</div><div class="flow-name">STEP-DOWN TRANS.</div></div>
+      <div class="flow-arrow">&#8594;</div>
+      <div class="flow-step"><div class="flow-icon">&#128225;</div><div class="flow-name">SMART METER</div></div>
+      <div class="flow-arrow">&#8594;</div>
+      <div class="flow-step highlight-step"><div class="flow-icon">&#127970;</div><div class="flow-name">CUSTOMER 24/7</div></div>
+    </div>
+  </div>
+
+  <div class="pillars reveal">
+    <div class="pillar">
+      <span class="pillar-num">01</span>
+      <span class="pillar-icon">&#127959;</span>
+      <h3>WattFarm — Generation</h3>
+      <p>Ground-mounted solar PV on WATTNG-owned or leased land. Nigeria averages 5.5-6.5 peak sun hours daily. LiFePO4 battery containers sized for 3-day full autonomy. A 15MW Phase 1 Lagos farm costs ~$4.2M and generates $2.8M annually at full capacity. Our fuel is free.</p>
+      <span class="tag tag-v">Asset-Backed Revenue</span>
+    </div>
+    <div class="pillar">
+      <span class="pillar-num">02</span>
+      <span class="pillar-icon">&#128268;</span>
+      <h3>WattGrid — Distribution</h3>
+      <p>33kV medium-voltage feeder lines from each farm to customer clusters. Step-down transformers at each cluster entry point convert to 240V/415V. WATTNG owns every metre of cable. One feeder serving 200+ customers earns N8-15M/month in recurring revenue for 20+ years.</p>
+      <span class="tag tag-e">Infrastructure Moat</span>
+    </div>
+    <div class="pillar">
+      <span class="pillar-num">03</span>
+      <span class="pillar-icon">&#128241;</span>
+      <h3>WattPay — Billing</h3>
+      <p>GSM smart meters at each customer's premises. Real-time data to our SCADA centre every 15 minutes. WattPay USSD, app, or bank transfer. Remote disconnection in under 60 seconds upon non-payment. Target collection rate: 97%+. No field visit required.</p>
+      <span class="tag tag-s">Recurring Revenue</span>
+    </div>
+  </div>
+
+  <div class="comparison-table reveal">
+    <h4>The Economic Case — Why Customers Sign Immediately</h4>
+    <table class="comp-tbl">
+      <thead>
+        <tr><th>Cost Component</th><th>Diesel Generator</th><th>WATTNG Solar</th><th>Customer Saving</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Electricity cost per kWh</td><td class="bad">N380-480/kWh</td><td class="good">N200/kWh</td><td class="volt-text">47-58% reduction</td></tr>
+        <tr><td>Upfront capital required</td><td class="bad">N2.5M-N15M (generator)</td><td class="good">N0 (zero upfront)</td><td class="volt-text">Full capex avoided</td></tr>
+        <tr><td>Maintenance burden</td><td class="bad">High (fuel, servicing)</td><td class="good">None (WATTNG handles all)</td><td class="volt-text">Time + cost saved</td></tr>
+        <tr><td>Power reliability</td><td class="bad">4-10 hours/day</td><td class="good">24/7 guaranteed</td><td class="volt-text">2-6x more uptime</td></tr>
+        <tr><td>Carbon emissions</td><td class="bad">High (diesel combustion)</td><td class="good">Zero (solar generation)</td><td class="volt-text">ESG compliance</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="why-now reveal" style="margin-top:48px;">
+    <div class="why-item">
+      <div class="icon">&#9728;</div>
+      <h4>Solar Cost Collapse</h4>
+      <p>Solar prices fell 90% in 10 years. Generating power via solar + battery now costs N80-120/kWh versus N380-480/kWh for diesel (2026). Solar wins on Day 1. This is arithmetic, not prediction.</p>
+    </div>
+    <div class="why-item">
+      <div class="icon">&#128241;</div>
+      <h4>Mobile Money Maturity</h4>
+      <p>OPay (40M users), PalmPay (30M), Flutterwave and Paystack provide payment rails to collect subscriptions from businesses in Aba, Kano, and Lagos — reliably and digitally.</p>
+    </div>
+    <div class="why-item">
+      <div class="icon">&#9878;</div>
+      <h4>Regulatory Clearance</h4>
+      <p>NERC Mini-Grid Regulations (revised 2023) and the IEDN licence framework explicitly permit private companies to generate, distribute, and sell electricity outside the national grid.</p>
+    </div>
+    <div class="why-item">
+      <div class="icon">&#127757;</div>
+      <h4>Carbon Credit Revenue</h4>
+      <p>Every kWh of solar power displaces diesel combustion. Sold to multinationals via Verra VCS. Zero marginal cost. $15M+ annually by Year 4. Permanently inaccessible to diesel competitors.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MODEL -->
+<section id="model">
+  <div class="eyebrow">Section 03 — How It Works</div>
+  <h2 class="section-title">THE PLAYBOOK<br><span class="hl-volt">STEP BY STEP</span></h2>
+
+  <div class="how-steps">
+    <div class="step-row reveal">
+      <div class="step-left"><div class="step-circle">1</div><div class="step-line"></div></div>
+      <div class="step-content">
+        <h4>Land Acquisition &amp; Farm Construction</h4>
+        <p>WATTNG secures 25-year land leases in peri-urban zones near target customer clusters. Ground-mounted solar arrays, battery storage containers (BESS), central inverters, and an operations control room are installed. A 15MW Phase 1 Lagos farm costs ~$4.2M and generates $2.8M annually at full capacity.</p>
+        <span class="step-note">Lagos Phase 1: 28ha at Ikorodu/Sagamu axis · 25-year lease</span>
+      </div>
+    </div>
+    <div class="step-row reveal">
+      <div class="step-left"><div class="step-circle">2</div><div class="step-line"></div></div>
+      <div class="step-content">
+        <h4>Run Private 33kV Distribution Lines to Customer Clusters</h4>
+        <p>From the farm, WATTNG installs 33kV medium-voltage feeder lines to each target cluster — a market, estate, or industrial park. Step-down transformers at each cluster entry convert to 240V/415V. WATTNG owns all infrastructure. One feeder serving 200 customers earns N8-15M/month in recurring revenue for 20+ years.</p>
+        <span class="step-note">45km of 33kV line per phase · 3x step-down transformers · WATTNG-owned right-of-way</span>
+      </div>
+    </div>
+    <div class="step-row reveal">
+      <div class="step-left"><div class="step-circle">3</div><div class="step-line"></div></div>
+      <div class="step-content">
+        <h4>Smart Meter Installation &amp; 5-Year Supply Agreement</h4>
+        <p>The only equipment at a customer's premises is a tamper-proof smart meter. Zero upfront cost. Customer signs a 5-year energy supply agreement at N200/kWh — 30-40% cheaper than diesel. The meter communicates over GSM to our SCADA system every 15 minutes. Average customer saves N85,000-N180,000/month versus their current diesel bill.</p>
+        <span class="step-note">Zero upfront · 5-year agreement · N200/kWh · 97%+ collection rate target</span>
+      </div>
+    </div>
+    <div class="step-row reveal">
+      <div class="step-left"><div class="step-circle">4</div><div class="step-line"></div></div>
+      <div class="step-content">
+        <h4>WattPay Collects Revenue. Smart Meter Enforces It.</h4>
+        <p>Customers pay via WattPay USSD (works on any phone), mobile app, or bank transfer. If payment lapses, the meter remotely restricts heavy loads while maintaining essential circuits. Full reconnection in under 60 seconds upon payment. No field visit required. Target collection rate: 97%+.</p>
+        <span class="step-note">USSD + app + bank transfer · Remote disconnect in under 60 seconds · No field visit</span>
+      </div>
+    </div>
+    <div class="step-row reveal">
+      <div class="step-left"><div class="step-circle">5</div><div class="step-line"></div></div>
+      <div class="step-content">
+        <h4>Cluster Expansion — The Physical Network Effect</h4>
+        <p>Once WATTNG's feeder line runs through a market or estate, every business in that cluster can connect at near-zero incremental cost. One anchor customer becomes fifty within months. The feeder line is the network — and it is already in the ground. Alaba International Market, Onitsha Main Market, Kano Textiles, Trade Fair Complex.</p>
+        <span class="step-note">One feeder → 200+ customers at near-zero incremental cost</span>
+      </div>
+    </div>
+    <div class="step-row reveal">
+      <div class="step-left"><div class="step-circle">6</div></div>
+      <div class="step-content">
+        <h4>Data Monetisation &amp; Secondary Revenue</h4>
+        <p>Smart meters generate granular real-time energy consumption data that no DisCo or government agency currently possesses. Packaged as the WattData API — sold by subscription to DisCos, government ministries, commodity traders, and real estate developers. 90%+ gross margin. Pure SaaS layered on top of infrastructure cash flows.</p>
+        <span class="step-note">WattData API · $300-$800/month per subscriber · 90%+ gross margin</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVENUE -->
+<section id="revenue">
+  <div class="eyebrow">Section 04 — Revenue Model</div>
+  <h2 class="section-title">SIX WAYS<br><span class="hl-volt">WE COMPOUND</span></h2>
+
+  <div class="rev-grid reveal">
+    <div class="rev-card">
+      <div class="amount">N200/kWh</div>
+      <h4>Energy Subscriptions</h4>
+      <p>Monthly energy bills at a fixed tariff. 5-year contracts create locked-in recurring revenue. Structural switching cost (N8-15M to revert to diesel) keeps churn near zero. ~85% of total revenue.</p>
+    </div>
+    <div class="rev-card">
+      <div class="amount">$15-25/t</div>
+      <h4>Carbon Credits (VCS)</h4>
+      <p>Every kWh of solar power displaces diesel combustion. Sold to multinationals via Verra VCS. Zero marginal cost. $15M+ annually by Year 4. ~8% of revenue. Inaccessible to fossil fuel competitors.</p>
+    </div>
+    <div class="rev-card">
+      <div class="amount">$300-800/mo</div>
+      <h4>WattData API</h4>
+      <p>Energy intelligence sold by subscription to DisCos, government, and real estate developers. 90%+ gross margin. Pure SaaS layered on top of infrastructure cash flows. ~4% of revenue.</p>
+    </div>
+    <div class="rev-card">
+      <div class="amount">2.5%</div>
+      <h4>Payment Processing Fees</h4>
+      <p>WattPay processes all energy payments. 2.5% transaction fee on every payment. At N500B annual payment volume (Year 5), this generates N12.5B in processing revenue independently of energy margin.</p>
+    </div>
+    <div class="rev-card">
+      <div class="amount">8% fee</div>
+      <h4>Asset Securitisation</h4>
+      <p>Installed solar portfolio packaged as asset-backed securities sold to institutional investors at 10-12% yield. DFI-eligible structure. Provides cheap capital for expansion. Competitors cannot access this.</p>
+    </div>
+    <div class="rev-card">
+      <div class="amount">N35-100K/mo</div>
+      <h4>Post-Contract Maintenance</h4>
+      <p>When 5-year agreements expire, customers transition to maintenance-only contracts. High-margin annuity from Year 5 onward requiring zero additional capital. Growing compounding stream.</p>
+    </div>
+  </div>
+
+  <h3 style="font-family:'Anton',sans-serif;font-size:32px;margin-bottom:24px;letter-spacing:1px;" class="reveal">Six-Year Financial Projections</h3>
+
+  <table class="projection-table reveal">
+    <thead>
+      <tr>
+        <th>Year</th>
+        <th>Active Customers</th>
+        <th>Installed Capacity</th>
+        <th>Total Revenue</th>
+        <th>EBITDA Margin</th>
+        <th>Valuation (8x)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Year 1</td><td>500</td><td>15 MW</td><td>$700K</td><td style="color:var(--ember);">-35%</td><td>—</td></tr>
+      <tr><td>Year 2</td><td>2,500</td><td>50 MW</td><td>$3.6M</td><td style="color:var(--ember);">-8%</td><td>—</td></tr>
+      <tr><td>Year 3</td><td>10,000</td><td>180 MW</td><td>$14.4M</td><td style="color:var(--volt);">+18%</td><td>$115M</td></tr>
+      <tr><td>Year 4</td><td>30,000</td><td>550 MW</td><td>$43M</td><td style="color:var(--volt);">+32%</td><td>$344M</td></tr>
+      <tr><td>Year 5</td><td>75,000</td><td>1.4 GW</td><td>$108M</td><td style="color:var(--volt);">+42%</td><td class="highlight">$864M — Unicorn</td></tr>
+      <tr><td>Year 6</td><td>150,000</td><td>3.0 GW</td><td>$500M+</td><td style="color:var(--volt);">+50%</td><td class="highlight">$4B+</td></tr>
+    </tbody>
+  </table>
+  <p style="font-family:'Space Mono',monospace;font-size:0.62rem;color:var(--dim);margin-top:12px;">*Projections at N1,500/USD. Revenue mix: Energy 85%, Carbon 8%, Data API 4%, Other 3%. Debt facilities secured separately from equity raises.</p>
+</section>
+
+<!-- MARKET -->
+<section id="market">
+  <div class="eyebrow">Section 05 — Market Size</div>
+  <h2 class="section-title">THE MARKET<br><span class="hl-elec">IS ENORMOUS</span></h2>
+
+  <p class="lead">We are not addressing a niche. We are addressing a replacement for Nigeria's entire electricity infrastructure — an annual market of N27 trillion that currently belongs entirely to diesel fuel distributors, generator importers, and maintenance contractors.</p>
+
+  <div class="market-stats reveal">
+    <div class="mstat">
+      <div class="big" style="color:var(--ember);">$65B</div>
+      <div class="unit">TAM — Africa diesel + generator spend</div>
+    </div>
+    <div class="mstat">
+      <div class="big" style="color:var(--sun);">N27T</div>
+      <div class="unit">SAM — Nigeria diesel + generator spend</div>
+    </div>
+    <div class="mstat">
+      <div class="big" style="color:var(--volt);">3.5M</div>
+      <div class="unit">Registered SMEs in Nigeria — our primary target market</div>
+    </div>
+    <div class="mstat">
+      <div class="big" style="color:var(--electric);">$500M</div>
+      <div class="unit">SOM — 150,000 customers by Year 6, less than 5% of SMEs</div>
+    </div>
+  </div>
+
+  <div class="why-now reveal">
+    <div class="why-item">
+      <div class="icon">&#127981;</div>
+      <h4>SME Clusters in Commercial Markets</h4>
+      <p>3.5M registered SMEs. N80K-N2M monthly diesel spend. Highest density: Alaba International Market, Onitsha Main Market, Kano Textiles, Trade Fair Complex, Computer Village Ikeja. Average contract value: N180,000/month.</p>
+    </div>
+    <div class="why-item">
+      <div class="icon">&#127973;</div>
+      <h4>Healthcare Facilities</h4>
+      <p>40,000+ registered facilities. N500K-N5M monthly diesel. Life-or-death motivation. Power outages kill patients. A hospital administrator will sign a WATTNG contract the same week they receive our proposal. Healthcare contracts never miss payments.</p>
+    </div>
+    <div class="why-item">
+      <div class="icon">&#127978;</div>
+      <h4>Residential Estates &amp; Gated Communities</h4>
+      <p>5,000+ major estates. N30K-N150K per unit per month. One estate management company signs a single contract covering all residents. A 200-unit estate at N120,000/unit generates N24M/month — N288M in annual recurring revenue from one deal.</p>
+    </div>
+    <div class="why-item">
+      <div class="icon">&#127979;</div>
+      <h4>Educational Institutions</h4>
+      <p>75,000+ registered schools. N200K-N5M monthly diesel. Private schools use reliable solar power as a marketing advantage to parents. University campuses can be 500kW+ installations generating N90M+/month from a single contract.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section id="roadmap">
+  <div class="eyebrow">Section 06 — Execution Plan</div>
+  <h2 class="section-title">LAGOS FIRST.<br><span class="hl-volt">THEN NIGERIA.</span><br><span class="hl-elec">THEN AFRICA.</span></h2>
+
+  <p class="lead" style="margin-bottom:48px;">We prove unit economics in Lagos first, then replicate city by city, farm by farm. Each farm funds the next through operating cash flow and asset-backed debt.</p>
+
+  <div class="roadmap-phases reveal">
+    <div class="phase">
+      <div class="phase-label">Phase 1 · Months 1–12</div>
+      <div class="phase-name">IGNITE</div>
+      <ul>
+        <li>Secure 28ha Lagos land (Ikorodu, 25yr lease)</li>
+        <li>Build 15MW solar + 60MWh BESS</li>
+        <li>Install 3 x 33kV feeder lines (Lagos)</li>
+        <li>500 customers connected and metered</li>
+        <li>NERC mini-grid licence secured</li>
+        <li>SCADA + WattPay platform live</li>
+        <li>Team: 45 people</li>
+        <li>Revenue run-rate: N1.1B/yr by Month 12</li>
+      </ul>
+      <div class="phase-goal">$5M SEED</div>
+    </div>
+    <div class="phase">
+      <div class="phase-label">Phase 2 · Months 13–30</div>
+      <div class="phase-name">EXPAND</div>
+      <ul>
+        <li>Lagos farm expanded to 50MW</li>
+        <li>Abuja farm: 20MW + 80MWh online</li>
+        <li>Port Harcourt farm: 15MW + 60MWh</li>
+        <li>2,500 total customers across 3 cities</li>
+        <li>First carbon credit sale: $250K+</li>
+        <li>WattPay mobile app launched</li>
+        <li>EBITDA break-even (Month 28)</li>
+        <li>Series A: $25M equity + $50M DFI debt</li>
+      </ul>
+      <div class="phase-goal">$25M SERIES A</div>
+    </div>
+    <div class="phase">
+      <div class="phase-label">Phase 3 · Months 31–54</div>
+      <div class="phase-name">DOMINATE</div>
+      <ul>
+        <li>Kano, Ibadan, Onitsha/Aba farms live</li>
+        <li>10,000 customers · 180MW installed</li>
+        <li>First securitisation: $80M bond facility</li>
+        <li>WattData API: 30 institutional clients</li>
+        <li>Government estate supply contracts</li>
+        <li>Carbon credits: $3M annual revenue</li>
+        <li>EBITDA margin: 18-25%</li>
+        <li>Series B: $75M equity + $150M debt</li>
+      </ul>
+      <div class="phase-goal">$75M SERIES B</div>
+    </div>
+    <div class="phase">
+      <div class="phase-label">Phase 4 · Months 55–72</div>
+      <div class="phase-name">BILLION</div>
+      <ul>
+        <li>All 36 states + FCT covered</li>
+        <li>150,000 customers · 3GW installed</li>
+        <li>Ghana and Kenya market entry</li>
+        <li>Dual IPO: NGX + London Stock Exchange</li>
+        <li>Carbon credits: $15M+ annually</li>
+        <li>$216M+ annual energy revenue</li>
+        <li>Largest private utility in West Africa</li>
+        <li>EBITDA margin: 50%+</li>
+      </ul>
+      <div class="phase-goal">$4B+ VALUATION</div>
+    </div>
+  </div>
+
+  <div class="city-grid reveal" style="margin-top:48px;">
+    <h3 style="font-family:'Anton',sans-serif;font-size:28px;letter-spacing:1px;margin-bottom:24px;color:var(--cream);">City-by-City Farm Deployment</h3>
+    <table class="projection-table">
+      <thead>
+        <tr><th>City</th><th>Phase</th><th>Farm Location</th><th>Capacity</th><th>Land</th><th>Lead Clusters</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Lagos</td><td>Ph. 1</td><td>Ikorodu/Sagamu axis</td><td>15MW + 60MWh</td><td>28ha</td><td>Alaba Market, Ikeja GRA, VI Estates</td></tr>
+        <tr><td>Abuja</td><td>Ph. 2</td><td>Kuje/Gwagwalada axis</td><td>20MW + 80MWh</td><td>32ha</td><td>Garki, Wuse II, Maitama, Gwarinpa</td></tr>
+        <tr><td>Port Harcourt</td><td>Ph. 2</td><td>Oyigbo/Eleme axis</td><td>15MW + 60MWh</td><td>22ha</td><td>GRA, Trans-Amadi Industrial</td></tr>
+        <tr><td>Kano</td><td>Ph. 3</td><td>Kano southern outskirts</td><td>30MW + 100MWh</td><td>45ha</td><td>Sabon Gari Market, Bompai Estate</td></tr>
+        <tr><td>Ibadan</td><td>Ph. 3</td><td>Oyo State agri-belt</td><td>20MW + 70MWh</td><td>30ha</td><td>Dugbe Market, UCH, Ring Road</td></tr>
+        <tr><td>Onitsha/Aba</td><td>Ph. 3-4</td><td>Anambra/Abia outskirts</td><td>25MW + 90MWh</td><td>38ha</td><td>Onitsha Main Market, Aba Industrial</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- MOAT -->
+<section id="moat">
+  <div class="eyebrow">Section 07 — Competitive Advantage</div>
+  <h2 class="section-title">THE MOAT<br><span class="hl-elec">NO ONE CROSSES</span></h2>
+
+  <p class="lead">Infrastructure companies are won by incumbency, physical assets, and switching costs — not by features or marketing. WATTNG's moat is acres of land, kilometres of cable, and tonnes of battery. You cannot disrupt a solar farm with a better algorithm.</p>
+
+  <div class="moat-grid reveal">
+    <div class="moat-item">
+      <h4>&#127959; The Farm Is Irreplaceable</h4>
+      <p>A competitor cannot copy 3GW of installed solar farms across 36 states. Each farm required land acquisition, NERC permits, civil construction, and commissioning. Replicating our Year 6 base takes 8+ years and $2B+. By then we have 5GW.</p>
+    </div>
+    <div class="moat-item">
+      <h4>&#128268; Our Distribution Lines Own the Access</h4>
+      <p>Our 33kV feeder lines are physical assets in WATTNG right-of-way corridors. Once we run a feeder through Alaba Market, no competitor runs another through the same streets. We own the physical access to our customer clusters.</p>
+    </div>
+    <div class="moat-item">
+      <h4>&#128202; Proprietary Energy Data — The Bloomberg Play</h4>
+      <p>By Year 3 we hold energy profiles for 10,000+ Nigerian businesses. This dataset appreciates in value as the installed base grows. It cannot be purchased or replicated. We become the Bloomberg terminal for Nigerian energy.</p>
+    </div>
+    <div class="moat-item">
+      <h4>&#8987; Physical Infrastructure Cannot Be Copied Quickly</h4>
+      <p>Each system required site assessment, engineering design, regulatory compliance, logistics, and commissioning. Replicating our installed base takes years and hundreds of millions — during which time we have grown further and deepened customer relationships.</p>
+    </div>
+    <div class="moat-item">
+      <h4>&#127757; Carbon Credits — Exclusive Revenue Stream</h4>
+      <p>Diesel generator suppliers cannot earn Verra VCS credits. WATTNG can. Every MWh of solar power creates verifiable offsets worth $15-25/tonne. By Year 4: $15M+ annually at near-zero marginal cost. Permanently inaccessible to fossil fuel competitors.</p>
+    </div>
+    <div class="moat-item">
+      <h4>&#128176; Asset-Backed Financing — The Capital Moat</h4>
+      <p>With 50MW+ of installed assets, we securitise them — bonds sold to pension funds and DFIs at 10-12% yield. This unlocks $200M+ in cheap debt. Competitors without an installed asset base cannot access this capital structure at all.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team">
+  <div class="eyebrow">Section 08 — The Team</div>
+  <h2 class="section-title">WHO<br><span class="hl-volt">EXECUTES THIS</span></h2>
+
+  <p class="lead">Infrastructure companies are won by operators, not visionaries. Every member of the WATTNG founding team has been specifically selected for their ability to execute in Nigeria's regulatory, commercial, and technical environment.</p>
+
+  <div class="team-grid reveal">
+    <div class="team-card">
+      <div class="team-avatar">CE</div>
+      <h4>CEO / Co-Founder</h4>
+      <div class="role">The Infrastructure Operator</div>
+      <p>Leads WATTNG's overall strategy and execution. Responsible for NERC regulatory engagement, capital raise, and the build-out of Nigeria's first private 33kV solar utility network from the ground up.</p>
+    </div>
+    <div class="team-card">
+      <div class="team-avatar">CT</div>
+      <h4>CTO / Co-Founder</h4>
+      <div class="role">The Energy Technology Builder</div>
+      <p>Owns the SCADA operations centre, IoT smart meter platform, WattPay payment integration, and WattData API. Ensures everything works reliably under Nigerian network and power conditions.</p>
+    </div>
+    <div class="team-card">
+      <div class="team-avatar">CC</div>
+      <h4>Chief Commercial Officer</h4>
+      <div class="role">The Deal Closer</div>
+      <p>Drives enterprise customer acquisition across market clusters, estates, hospitals, and institutions. Owns relationships with market union leaders, estate developers, and government procurement officers.</p>
+    </div>
+    <div class="team-card">
+      <div class="team-avatar">CF</div>
+      <h4>CFO</h4>
+      <div class="role">The Capital Architect</div>
+      <p>Structures asset-backed securities, closes DFI debt facilities, and manages FX risk on a N/$ mixed revenue book. Critical for Series A onward and the securitisation programme.</p>
+    </div>
+    <div class="team-card">
+      <div class="team-avatar">HE</div>
+      <h4>Head of Engineering &amp; Operations</h4>
+      <div class="role">The Execution Engine</div>
+      <p>Owns the farm deployment and feeder installation programme, quality control across all systems, and field engineering operations. Ensures every installation runs to spec.</p>
+    </div>
+    <div class="team-card">
+      <div class="team-avatar">HC</div>
+      <h4>Head of Carbon &amp; ESG</h4>
+      <div class="role">The Revenue Creator</div>
+      <p>Verra VCS methodology specialist. Structures and sells carbon credits from our solar output to European and North American corporations. Turns solar generation into $15M/year of additional revenue.</p>
+    </div>
+  </div>
+
+  <div class="risk-table reveal" style="margin-top:56px;">
+    <h3 style="font-family:'Anton',sans-serif;font-size:28px;letter-spacing:1px;margin-bottom:24px;color:var(--cream);">Key Risk Factors &amp; Mitigations</h3>
+    <table class="projection-table">
+      <thead>
+        <tr><th>Risk</th><th>Mitigation</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Customer Payment Default</td><td>Remote disconnection via IoT within 48 hours. 97%+ collection rate target aligned with M-Kopa Kenya PAYG model.</td></tr>
+        <tr><td>FX Risk (Naira Depreciation)</td><td>Contracts indexed to CPI annually. Carbon credit USD revenue = 8-10% natural hedge. FX hedge in Series A debt facility.</td></tr>
+        <tr><td>Regulatory Change</td><td>Active NERC engagement via Nigerian Renewable Energy Association. DFI involvement (IFC, AfDB) provides diplomatic protection.</td></tr>
+        <tr><td>Operational Execution</td><td>Lagos-only start. 72-hour installation SLA within operational geographies only. Local-hire-only engineering policy.</td></tr>
+        <tr><td>Hardware Supply Chain</td><td>3-month inventory buffers. Three qualified suppliers per hardware category. Local battery assembly partnership target Year 2.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ASK -->
+<section id="ask">
+  <div class="eyebrow" style="position:relative;">Section 09 — The Raise</div>
+  <div class="ask-big">
+    SEED:<br><span style="color:var(--volt);">$5M</span>
+  </div>
+
+  <div class="ask-meta reveal">
+    <div class="ask-meta-item">
+      <div class="ask-meta-label">Stage</div>
+      <div class="ask-meta-val">Pre-Series A Seed</div>
+    </div>
+    <div class="ask-meta-item">
+      <div class="ask-meta-label">Instrument</div>
+      <div class="ask-meta-val">Convertible SAFE or Priced Equity</div>
+    </div>
+    <div class="ask-meta-item">
+      <div class="ask-meta-label">Series A Target</div>
+      <div class="ask-meta-val">$25M equity + $50M debt (18 months)</div>
+    </div>
+    <div class="ask-meta-item">
+      <div class="ask-meta-label">Jurisdiction</div>
+      <div class="ask-meta-val">Federal Republic of Nigeria</div>
+    </div>
+  </div>
+
+  <div class="ask-breakdown">
+    <div class="ask-item">
+      <h3>$2.5M</h3>
+      <p>Farm Construction<br>(Solar + BESS + Civil)<br><span style="color:var(--dim);font-size:0.55rem;letter-spacing:0.1em;">15MW solar PV + 60MWh LiFePO4 BESS + inverters + control room on 28ha — 50%</span></p>
+    </div>
+    <div class="ask-item">
+      <h3>$1.1M</h3>
+      <p>Technology Platform<br>(SCADA + WattPay + Meters)<br><span style="color:var(--dim);font-size:0.55rem;letter-spacing:0.1em;">SCADA ops centre + 500 IoT smart meters + WattPay USSD &amp; app + WattData API — 22%</span></p>
+    </div>
+    <div class="ask-item">
+      <h3>$900K</h3>
+      <p>Team &amp; Operations<br>(18-month runway)<br><span style="color:var(--dim);font-size:0.55rem;letter-spacing:0.1em;">45 people: 20 eng/ops, 10 sales, 8 technology, 7 finance/legal/regulatory — 18%</span></p>
+    </div>
+    <div class="ask-item">
+      <h3>$500K</h3>
+      <p>Distribution + Regulatory<br>(33kV Lines + NERC Licence)<br><span style="color:var(--dim);font-size:0.55rem;letter-spacing:0.1em;">45km 33kV line + step-down transformers + NERC mini-grid licence + Verra VCS registration — 10%</span></p>
+    </div>
+  </div>
+
+  <div class="milestones reveal" style="margin-top:64px;">
+    <h3 style="font-family:'Anton',sans-serif;font-size:28px;letter-spacing:1px;margin-bottom:24px;color:var(--cream);">12-Month Milestones — What $5M Delivers</h3>
+    <table class="projection-table">
+      <thead>
+        <tr><th>Milestone</th><th>Deliverable</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Month 2</td><td>Land secured, 25-year lease signed. Engineering and permitting process begins.</td></tr>
+        <tr><td>Month 7</td><td>NERC mini-grid licence granted. Farm construction on schedule. Regulatory moat established.</td></tr>
+        <tr><td>Month 9</td><td>Farm construction complete. 15MW solar + 60MWh BESS fully operational.</td></tr>
+        <tr><td>Month 10</td><td>First 3 feeder lines energised. Distribution network live. First power delivered to customers.</td></tr>
+        <tr><td>Month 11</td><td>100 customers connected, metered, and billing. Revenue model validated.</td></tr>
+        <tr><td>Month 12</td><td>500+ active customers. 15MW installed. N1.1B annual revenue run-rate. Series A launched.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="next-steps reveal" style="margin-top:64px;">
+    <h3 style="font-family:'Anton',sans-serif;font-size:28px;letter-spacing:1px;margin-bottom:24px;color:var(--volt);">Next Steps</h3>
+    <div class="steps-list">
+      <div class="next-step"><span class="ns-num">01</span><div><strong>Introductory call with founder — Oni Oluyemi Victor</strong><div class="ns-time">This week</div></div></div>
+      <div class="next-step"><span class="ns-num">02</span><div><strong>Share due diligence materials: financial model, land survey, NERC application draft</strong><div class="ns-time">Week 1-2</div></div></div>
+      <div class="next-step"><span class="ns-num">03</span><div><strong>Site visit to proposed Lagos farm location (Ikorodu axis)</strong><div class="ns-time">Week 2-3</div></div></div>
+      <div class="next-step"><span class="ns-num">04</span><div><strong>Term sheet discussion and seed round documentation</strong><div class="ns-time">Week 3-4</div></div></div>
+      <div class="next-step"><span class="ns-num">05</span><div><strong>Close seed round — commence land lease and farm construction</strong><div class="ns-time">Month 1-2</div></div></div>
+    </div>
+  </div>
+
+  <div class="closing-line reveal">
+    "Nigeria's power problem has never been solved because it required patient capital, a physical infrastructure model that bypasses the broken national grid entirely, and the operational discipline to build farms, run distribution lines, and meter customers at national scale — all arriving at the same moment. That moment is now."
+    <br><br>
+    <strong style="color:var(--volt);font-style:normal;font-family:'Anton',sans-serif;font-size:22px;letter-spacing:1px;">WATTNG IS NOT A BET ON HOPE. IT IS A BET ON INFRASTRUCTURE ARITHMETIC.</strong>
+    <br><br>
+    The diesel is being burned today. The N27 trillion is being spent today. Solar is cheaper than diesel today. The regulatory framework permits private distributed energy today. Every element is in place.
+    <br><br>
+    <span style="font-style:normal;font-family:'Space Mono',monospace;font-size:0.72rem;letter-spacing:0.15em;color:var(--electric);">— Oni Oluyemi Victor, Founder, WATTNG</span>
+  </div>
+</section>
+
+<!-- WAITLIST -->
+<section id="waitlist">
+  <div class="waitlist-inner reveal">
+    <div class="eyebrow" style="justify-content:center;">Section 10 — Get In Touch</div>
+    <h2 class="section-title">INVEST IN<br><span class="hl-volt">NIGERIA'S GRID</span></h2>
+    <p class="lead">Join the waitlist to receive our due diligence pack, financial model, and land survey — or to schedule an introductory call with founder Oni Oluyemi Victor.</p>
+
+    <div class="contact-details">
+      <div class="contact-item"><span class="contact-label">FOUNDER</span><span class="contact-val">Oni Oluyemi Victor</span></div>
+      <div class="contact-item"><span class="contact-label">EMAIL</span><span class="contact-val"><a href="mailto:onioluyemi@yahoo.com" style="color:var(--electric);text-decoration:none;">onioluyemi@yahoo.com</a></span></div>
+      <div class="contact-item"><span class="contact-label">PHONE</span><span class="contact-val">+234 814 699 6503</span></div>
+    </div>
+
+    <div class="waitlist-form">
+      <input type="text" id="wl-name" placeholder="YOUR NAME" />
+      <input type="email" id="wl-email" placeholder="YOUR EMAIL ADDRESS" />
+      <input type="text" id="wl-org" placeholder="COMPANY / ORGANISATION (OPTIONAL)" />
+      <button class="waitlist-btn" onclick="joinWaitlist()">REQUEST INVESTOR PACK &#x2192;</button>
+    </div>
+
+    <div class="waitlist-msg" id="wl-msg"></div>
+    <div class="waitlist-count">&#128274; Confidential — authorised recipients only. Document reproduction prohibited.</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <div class="f-logo">WATTNG</div>
+    <p style="font-family:'Space Mono',monospace;font-size:0.62rem;color:var(--dim);margin-top:8px;letter-spacing:0.15em;">Nigeria's Private Power Utility</p>
+    <p style="font-family:'Space Mono',monospace;font-size:0.58rem;color:rgba(240,237,232,0.15);margin-top:6px;">Lagos · Abuja · Port Harcourt · Kano · 2026</p>
+  </div>
+  <div class="f-right">
+    <p>We build, own, and operate Nigeria's solar utility network.</p>
+    <p>© 2026 WATTNG — Confidential Investor Proposal</p>
+    <p style="margin-top:12px;opacity:0.4;">NERC Licensed · CBN Regulated Payments · Verra VCS Carbon Certified</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+</body>
+</html>
